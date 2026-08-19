@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Friends of Finance — Community Activity CRM</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">FoF</div><div><strong>Friends of Finance</strong><span>Community CRM</span></div></div>
+    <nav>
+      <a class="active" href="#dashboard">Dashboard</a>
+      <a href="#members">Members</a>
+      <a href="#help">Help & Settings</a>
+    </nav>
+    <div class="sidebar-note"><strong>Privacy & safety</strong><p>Fictional demo data only. Commercial signals never affect activity scores and require human review.</p></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><div><p class="eyebrow">COMMUNITY OPERATIONS</p><h1>Community Activity CRM</h1><p class="subtitle">Track member activity, identify follow-ups, and keep outreach human-reviewed.</p></div><div class="date-chip">Demo workspace</div></header>
+
+    <section id="dashboard" class="stats" aria-label="Member summary">
+      <div class="stat"><span>Total Members</span><strong id="totalCount">0</strong></div>
+      <div class="stat"><span>New</span><strong id="newCount">0</strong></div>
+      <div class="stat"><span>Active</span><strong id="activeCount">0</strong></div>
+      <div class="stat"><span>Highly Active</span><strong id="highCount">0</strong></div>
+      <div class="stat"><span>At Risk</span><strong id="riskCount">0</strong></div>
+      <div class="stat"><span>Dormant</span><strong id="dormantCount">0</strong></div>
+    </section>
+
+    <section class="panel" id="members">
+      <div class="panel-head"><div><h2>Member Activity</h2><p>Search, filter and review recent community behaviour.</p></div><button id="resetBtn" class="ghost">Reset filters</button></div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search name, company or role…" aria-label="Search members" />
+        <select id="statusFilter"><option value="all">All statuses</option><option>New</option><option>Active</option><option>Highly Active</option><option>At Risk</option><option>Dormant</option></select>
+        <select id="spaceFilter"><option value="all">All spaces</option><option>Finance Workflows</option><option>Tools & Systems</option><option>Ask Finance Peers</option><option>Interviews & Stories</option></select>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th>Member</th><th>Role / Company</th><th>Space</th><th>Last Activity</th><th>Activities</th><th>Status</th><th>Next Action</th><th></th></tr></thead><tbody id="memberRows"></tbody></table></div>
+      <p class="table-note" id="resultCount"></p>
+    </section>
+
+    <section class="grid-2">
+      <section class="panel detail-panel"><div class="panel-head"><div><h2>Member Detail</h2><p id="detailHint">Select a member to view history.</p></div></div><div id="detailContent" class="empty">Choose “View” on a member row.</div></section>
+      <section class="panel ai-panel"><div class="panel-head"><div><h2>AI-Assisted Next Action</h2><p>Suggestions are generated from activity patterns only.</p></div><span class="review-badge">Human review required</span></div><div id="aiContent" class="empty">Select a member to generate a fictional suggestion.</div><div class="guardrails"><strong>Safeguards</strong><ul><li>No automated messages are sent.</li><li>Commercial signals are excluded from activity scoring.</li><li>Any outreach recommendation requires human approval.</li></ul></div></section>
+    </section>
+
+    <section class="panel commercial"><div class="panel-head"><div><h2>Commercial Signals — Separate Review Queue</h2><p>Kept outside member activity scoring.</p></div><span class="review-badge">Human review</span></div><div class="commercial-box"><strong>Demo rule:</strong> possible commercial intent may be recorded separately when explicitly observed, but it never changes a member’s New / Active / Highly Active / At Risk / Dormant status. Treat as a manual-review signal only.</div></section>
+
+    <section id="help" class="panel help"><div class="panel-head"><div><h2>Help & Settings</h2><p>How the demo CRM works.</p></div></div><div class="help-grid"><div><h3>Activity status rules</h3><ul><li><strong>New:</strong> joined recently and has limited activity.</li><li><strong>Highly Active:</strong> 8+ recorded activities with recent engagement.</li><li><strong>Active:</strong> regular recent engagement.</li><li><strong>At Risk:</strong> engagement is declining or the last activity is getting old.</li><li><strong>Dormant:</strong> no meaningful activity for an extended period.</li></ul></div><div><h3>AI feature</h3><p>The AI-assisted card produces a suggested next step from the fictional activity history. It is intentionally advisory: no message is generated for automatic sending and every suggestion requires human review.</p><h3>Testing</h3><p>Tested search, status filtering, community-space filtering, reset controls, member detail rendering and next-action generation using the included fictional dataset.</p></div></div></section>
+    <footer>Friends of Finance Community Activity CRM · Fictional demo data · Built for Task 3</footer>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
